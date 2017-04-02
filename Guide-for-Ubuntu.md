@@ -135,4 +135,4 @@ pm2 start run.py -n "bot" --interpreter=python3.5
 pm2 start run.py -n "bot" --interpreter=python3
 ```
 
-To manage and review the status of the bot, type `pm2 status`. To view the logs/console for the bot, type `pm2 logs`. pm2 will restart the script if it breaks, and show you the uptime among other details on the status page.
+To manage and review the status of the bot, type `pm2 status`. To view the logs/console for the bot, type `pm2 logs`. pm2 will restart the script if it breaks, and show you the uptime among other details on the status page. More information about how to use pm2 can be found here: https://www.npmjs.com/package/pm2
