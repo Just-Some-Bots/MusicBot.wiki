@@ -9,7 +9,7 @@
 ## 1: Dependencies
 The bot requires **other software** installed on your Debian machine. You should **run the following commands** in Debian's console in order.
 
-````
+```
 sudo apt-get install git libopus-dev libffi-dev libsodium-dev -y
 sudo apt-get install build-essential libncursesw5-dev libgdbm-dev libc6-dev zlib1g-dev libsqlite3-dev tk-dev libssl-dev openssl -y
 ```
