@@ -61,7 +61,7 @@ To play a YouTube playlist with the bot, ensure you use the correct URL for the 
 ### What license does the bot use?
 The bot is licensed under the **MIT License**.
 
-###OS X - `Warning:ffmpeg-3.x.x already installed, it's just not linked`?
+### (MacOS) `Warning:ffmpeg-3.x.x already installed, it's just not linked`?
 
 To resolve this issue of FFMPEG not linking itself run the following command:
 
@@ -84,7 +84,7 @@ Now install ffmpeg on your system, and link it up:
 
 Now you should be good to go.
 
-###OS X - Brew link isn't working!?
+### (MacOS) Brew link isn't working!?
 
     Error: The `brew link` step did not complete successfully
     The formula built, but is not symlinked into /usr/local
