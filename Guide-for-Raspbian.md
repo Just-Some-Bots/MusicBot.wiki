@@ -30,9 +30,9 @@ The bot requires **other software** installed on your Raspberry Pi. Run these co
 Raspbian doesn't come with the correct version of Python out of the box. **We will install the correct version ourselves**. **This process can take a while**, as we're building Python from scratch.
 
     cd ~
-    wget https://www.python.org/ftp/python/3.5.0/Python-3.5.0.tgz
-    tar -zxvf Python-3.5.0.tgz
-    cd Python-3.5.0
+    wget https://www.python.org/ftp/python/3.5.3/Python-3.5.3.tgz
+    tar -zxvf Python-3.5.3.tgz
+    cd Python-3.5.3
     ./configure
 
 If you own a **quad-core** Raspberry Pi (3 B or higher), you can add `-j4` to the end of the next command (making it `make -j4`) to speed up the build process considerably. **Building Python may take a while**.
@@ -40,7 +40,7 @@ If you own a **quad-core** Raspberry Pi (3 B or higher), you can add `-j4` to th
     make -j4
     sudo make install
 
-**To check that Python installed correctly**, use the command `python3.5 --version`. It should output something like `Python 3.5.0`.
+**To check that Python installed correctly**, use the command `python3.5 --version`. It should output something like `Python 3.5.3`.
 
 ### 1.c: Pip
 Pip is needed to install the **Python dependencies** required to run the bot, so lets ensure that pip is installed. **Run these commands**:
