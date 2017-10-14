@@ -2,6 +2,9 @@
 <img src="http://i.imgur.com/iVHLcAU.png">
 </p>
 
+### I'm receiving a websocket issue when I update my dependencies, help!
+If you are getting an error in red text when you update your dependencies and it says something about websockets, this may be due to conflicting versions of python installed on your system. We recommend removing all version of python that you don't need and installing just just one version of python. Remember Python version 3.5.1+ is required for this bot.
+
 ### How do I create a bot account?
 1. Go to the [Discord developers](https://discordapp.com/developers/applications/me) page
 2. Click **New Application**
