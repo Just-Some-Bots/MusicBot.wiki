@@ -6,6 +6,8 @@
 <p align="center">Some information may not be applicable to other Raspberry Pis.</p>
 <p align="center">This guide assumes that you have knowledge of how to connect to your Raspberry Pi using an SSH and (S)FTP client.</p>
 
+> Alternatively there is an **unofficial install script [here](https://gist.github.com/CubeReflexion/96712b625cbaf4e6540cfe10004b8ee6)**, courtesy of CubeReflexion. May be outdated.
+
 ## 1: Dependencies
 The bot requires **other software** installed on your Raspberry Pi. Run these commands:
 
