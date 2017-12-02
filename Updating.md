@@ -6,6 +6,8 @@ To update the bot, open the **console** (Linux)/**Terminal** (OSX)/**Git Bash** 
 
     git pull
 
+Make sure you run the command in the folder you have the bot installed to.
+
 ----
 
 :warning: If you get an error similar to `Your local changes to the following files would be overwritten by merge`, backup your `autoplaylist.txt` file to another location, then run these commands:
