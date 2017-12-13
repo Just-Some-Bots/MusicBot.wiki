@@ -50,7 +50,7 @@ To play a YouTube playlist with the bot, ensure you use the correct URL for the 
 **No**. This is mostly because it violates the Terms of Service agreements of those services.
 
 ### Does the bot support Twitch and other streams?
-**No**, but it will very soon.
+**Yes**, using the `!stream` command. Bare in mind that this is an experimental feature and not always guaranteed to work as intended.
 
 ### Can the bot play music that's already on my computer?
 **No**, but it will very soon.
