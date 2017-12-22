@@ -19,7 +19,7 @@ If you don't know your system's architecture, see this [How-To Geek article](htt
 **Run the setup program** by double-clicking it. You'll go through a series of prompts. **Make sure you check the boxes**:
 
 * `Install launcher for all users (recommended)`
-* `Add Python 3.5 to PATH`
+* `Add Python 3.6 to PATH`
 
 At the end of the installation, click **Close** to exit the setup wizard.
 
