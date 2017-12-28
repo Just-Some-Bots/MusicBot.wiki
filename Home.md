@@ -1,3 +1,9 @@
+_If you're having issues that our guides and pages don't solve, join our server by clicking this banner:_ 
+
+[![Discord](https://discordapp.com/api/guilds/129489631539494912/widget.png)](http://discord.gg/bots)
+
+***
+
 ### Welcome to the MusicBot Wiki
 This wiki is designed to help you install, configure and troubleshoot issues with the MusicBot. **Please read the pages on the sidebar to the right** if you have questions or issues.
 
@@ -28,8 +34,3 @@ These are versions of MusicBot that we don't maintain. They usually run our curr
 <a href="https://github.com/SexualRhinoceros/MusicBot/wiki/Modification"><img src="http://i.imgur.com/Xluk1hv.png"></a>
 <a href="https://github.com/SexualRhinoceros/MusicBot/wiki/FAQ"><img src="http://i.imgur.com/iVHLcAU.png"></a>
 </p>
-
-### Need help?
-The information on the wiki pages accessible through the sidebar on the right **may contain answers to your questions**. Please read them. **If you still have an issue**, join our [Discord server](http://discord.gg/bots).
-
-[![Discord](https://discordapp.com/api/guilds/129489631539494912/widget.png)](http://discord.gg/bots)
