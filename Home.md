@@ -28,7 +28,3 @@ These are versions of MusicBot that we don't maintain. They usually run our curr
 <a href="https://github.com/SexualRhinoceros/MusicBot/wiki/Modification"><img src="http://i.imgur.com/Xluk1hv.png"></a>
 <a href="https://github.com/SexualRhinoceros/MusicBot/wiki/FAQ"><img src="http://i.imgur.com/iVHLcAU.png"></a>
 </p>
-
-_If you're having issues that our guides and pages don't solve, join our server by clicking this banner:_ 
-
-[![Discord](https://discordapp.com/api/guilds/129489631539494912/widget.png)](http://discord.gg/bots)
