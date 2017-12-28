@@ -2,6 +2,9 @@
 <img src="http://i.imgur.com/iVHLcAU.png">
 </p>
 
+### I'm getting a "Failed environment check: bot was not installed using Git" error
+This error indicates that you did not use `git clone` to install the bot, and instead downloaded it as a ZIP file. We no longer support users who download the ZIP file for the bot as it can cause too many issues. For the correct installation steps, see https://github.com/Just-Some-Bots/MusicBot/wiki. Any video tutorials and guides on YouTube are not official and may be outdated.
+
 ### I'm receiving a websocket issue when I update my dependencies, help!
 If you are getting an error in red text when you update your dependencies and it says something about websockets, this may be due to conflicting versions of python installed on your system. We recommend removing all version of python that you don't need and installing just just one version of python. Remember Python version 3.5.1+ is required for this bot.
 
