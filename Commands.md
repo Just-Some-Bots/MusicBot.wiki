@@ -55,7 +55,7 @@ Sends a message to the user with a list of all of the IDs on the server, so that
 #### `!perms`
 Sends a message to the user with their bot permissions.
 
-#### `!stream`
+#### `!stream <url>`
 Streams a URL. This can be a Twitch, YouTube, etc livestream, or a radio stream. This feature of the bot is experimental and may have some issues.
 
 #### `!save`
