@@ -18,7 +18,7 @@ sudo apt-get install software-properties-common -y
 > Run the following commands on **Ubuntu 14.04** only
 
 ```sh
-sudo add-apt-repository ppa:fkrull/deadsnakes -y
+sudo add-apt-repository ppa:deadsnakes -y
 sudo add-apt-repository ppa:mc3man/trusty-media -y
 sudo add-apt-repository ppa:chris-lea/libsodium -y
 
