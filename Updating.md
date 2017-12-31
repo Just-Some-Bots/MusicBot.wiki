@@ -4,7 +4,7 @@
 
 To update the bot, open the **console** (Linux)/**Terminal** (OSX)/**Git Bash** (Windows) and run the following command:
 
-    git pul
+    git pull
 
 **Make sure you run the command in the folder you have the bot installed to**.
 
