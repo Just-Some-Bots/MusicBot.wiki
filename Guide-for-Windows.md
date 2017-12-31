@@ -9,17 +9,19 @@
 The bot requires **other software** installed on your Windows computer to run successfully.
 
 ### 1.a: Python
+> There is a known issue that can occur with Python 3.6 when updating your dependencies. Use Python 3.5 instead for now. The links below have been changed back to 3.5.
+
 To install the correct version of Python, click on the link for the version that is right for your system.
 
-* 32-bit: https://www.python.org/ftp/python/3.6.4/python-3.6.4.exe
-* 64-bit: https://www.python.org/ftp/python/3.6.4/python-3.6.4-amd64.exe
+* 32-bit: https://www.python.org/ftp/python/3.5.4/python-3.5.4.exe
+* 64-bit: https://www.python.org/ftp/python/3.5.4/python-3.5.4-amd64.exe
 
 If you don't know your system's architecture, see this [How-To Geek article](http://www.howtogeek.com/howto/21726/how-do-i-know-if-im-running-32-bit-or-64-bit-windows-answers/).
 
 **Run the setup program** by double-clicking it. You'll go through a series of prompts. **Make sure you check the boxes**:
 
 * `Install launcher for all users (recommended)`
-* `Add Python 3.6 to PATH`
+* `Add Python 3.5 to PATH`
 
 At the end of the installation, click **Close** to exit the setup wizard.
 
