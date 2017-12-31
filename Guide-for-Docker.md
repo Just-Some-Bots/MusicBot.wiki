@@ -1,3 +1,5 @@
+**Warning: We no longer provide support for Docker. While our repo includes a DOCKERFILE, it may not build properly. While it's more than likely possible to do, you're on your own if you try to install the bot using Docker.**
+
 <p align="center">
 <img src="http://i.imgur.com/L6WQOD2.png">
 </p>
