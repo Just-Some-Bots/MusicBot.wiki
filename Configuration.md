@@ -12,15 +12,11 @@ If the bot does not detect the `options.ini` file when it starts, then it will a
 
 ## Credentials
 
-If you are using a **normal user account** for your bot, add a **semi-colon** at the start of the `Token =` line and **remove** the semi-colons at the start of the the lines for `Email =` and `Password =`. You should enter the accounts email and password after the equal signs of the appropriate lines. For example:
-
-    ;Token =
-    Email = hello@hello.com
-    Password = test
-
-If you are using a **bot account**, which you **should be using**, you **do not** have to change anything from the example options file. The `Token =` line should **not** have a semi-colon at the start, while the `Email =` and `Password =` line should. You should enter the bot account's **token** after `Token =`. For example:
+First, create a bot account (see [here](https://github.com/Just-Some-Bots/MusicBot/wiki/FAQ)). You should enter the bot account's **token** after `Token =`. For example:
 
     Token = MTc0ODcyPOWyNzg3MzYzODQx.DlaYdr.9PuLx1x9LAS979axVXTVfrRE5nL
+
+
 
 <p align="center">
 <img src="http://i.imgur.com/Y0GXcJQ.png">
