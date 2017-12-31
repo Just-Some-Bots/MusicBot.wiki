@@ -4,9 +4,9 @@
 
 To update the bot, open the **console** (Linux)/**Terminal** (OSX)/**Git Bash** (Windows) and run the following command:
 
-    git stash && git pull && git stash pop
+    git pul
 
-**Make sure you run the command in the folder you have the bot installed to**. These commands will save your local changes, update the bot, and then try to re-apply your changes.
+**Make sure you run the command in the folder you have the bot installed to**.
 
 ----
 
