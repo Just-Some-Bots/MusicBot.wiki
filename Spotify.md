@@ -2,7 +2,7 @@
 
 MusicBot has limited integration with Spotify, in that it automatically converts playlist links, song links, and Spotify URIs to their nearest match equivalents on YouTube. Full integration isn't possible because Spotify does not allow you to stream or download full tracks, but this is a reasonable alternative.
 
-To enable Spotify integration, you need to do a few things, including obtaining an access code that we will use on calls to Spotify's API.
+To enable Spotify integration, follow the steps below.
 
 ## Setting up
 ### Create an application
