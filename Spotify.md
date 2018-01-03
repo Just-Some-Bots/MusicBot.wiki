@@ -1,6 +1,6 @@
 > ⚠️ This feature is currently in development and is only available in the `review` branch of the bot. It will likely be released in version 1.9.7. If you attempt to use it, be aware that it may be buggy or break.
 
-MusicBot has limited integration with Spotify, in that it automatically converts playlist links, song links, and Spotify URIs to their nearest match equivalents on YouTube. Full integration isn't possible because Spotify does not allow you to stream or download full tracks, but this is a reasonable alternative.
+MusicBot has limited integration with Spotify, in that it automatically converts Spotify URIs to their nearest match equivalents on YouTube. Full integration isn't possible because Spotify does not allow you to stream or download full tracks, but this is a reasonable alternative.
 
 To enable Spotify integration, follow the steps below.
 
