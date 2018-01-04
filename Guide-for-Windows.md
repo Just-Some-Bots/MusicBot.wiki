@@ -31,7 +31,7 @@ Git is needed to download the bot from GitHub. We will **only help you in future
 * `Checkout Windows-style, commit Unix-style endings` (under **Configure the line ending conversions**)
 * `Use MinTTY (the default terminal MSYS2)` (under **Configuring the terminal emulator to use with Git Bash**)
 
-At the end of the installation, you will **be able to use Git Bash** by **right-clicking a folder** and selecting `Git Bash` (or `Git Bash Here`) from the menu.
+At the end of the installation, you will **be able to use Git Bash** by **right-clicking inside of a folder** and selecting `Git Bash` (or `Git Bash Here`) from the menu.
 
 ## 2: Clone
 Open **Git Bash** (as explained at the end of the last section) and enter the following command to **clone** (download) the MusicBot.
