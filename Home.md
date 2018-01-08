@@ -12,13 +12,6 @@
 <a href="https://github.com/Just-Some-Bots/MusicBot/wiki/Guide-for-Debian"><img src="https://kek.gg/i/6xb6Rr.png"></a>
 </p>
 
-### Un-official distributions
-
-These are versions of MusicBot that we don't maintain. They usually run our current version of MusicBot, but allow you to install it through different means. If you have problems with these versions, please contact the authors.
-
-* [Docker](https://github.com/Just-Some-Bots/MusicBot/wiki/Guide-for-Docker)
-* [Ansible Playbook](https://github.com/dmuth/MusicBot-Ansible) by [dmuth](https://github.com/dmuth)
-
 ***
 
 ### Information
