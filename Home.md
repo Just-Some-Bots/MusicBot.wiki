@@ -1,3 +1,5 @@
+### How to install
+
 <p align="center">
 <strong>Select your operating system.</strong>
 </p>
